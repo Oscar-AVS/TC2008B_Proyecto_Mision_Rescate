@@ -10308,7 +10308,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 627053887}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 740093599}
+        m_TargetAssemblyTypeName: SimulationControlUI, Assembly-CSharp
+        m_MethodName: RestartSimulation
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &627053887
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12344,6 +12356,7 @@ GameObject:
   - component: {fileID: 740093597}
   - component: {fileID: 740093596}
   - component: {fileID: 740093598}
+  - component: {fileID: 740093599}
   m_Layer: 0
   m_Name: TopControlPanel
   m_TagString: Untagged
@@ -12437,6 +12450,19 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &740093599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 740093594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48970b3cf0fe9472da47b49af245c264, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimulationControlUI
+  pauseButtonText: {fileID: 1509109427}
 --- !u!1 &740666779
 GameObject:
   m_ObjectHideFlags: 0
@@ -28560,7 +28586,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1667174744}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 740093599}
+        m_TargetAssemblyTypeName: SimulationControlUI, Assembly-CSharp
+        m_MethodName: TogglePause
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1667174744
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30741,7 +30779,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1775820995}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 740093599}
+        m_TargetAssemblyTypeName: SimulationControlUI, Assembly-CSharp
+        m_MethodName: StopSimulation
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1775820995
 MonoBehaviour:
   m_ObjectHideFlags: 0
