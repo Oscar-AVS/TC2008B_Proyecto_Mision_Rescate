@@ -19,6 +19,7 @@ public class MenuManager : MonoBehaviour
     public GameObject simulationButtons;
     // referencia para restablecer la pausa y la detención
     public SimulationControlUI simulationControls;
+    public TimeManager timeManager;
 
     // guarda la modalidad elegida durante la misión
     public SimulationMode SelectedMode { get; private set; }
@@ -66,13 +67,14 @@ public class MenuManager : MonoBehaviour
     public void ReturnToMainMenu()
     {
         SelectedMode = SimulationMode.None;
-        simulationControls.RestartSimulation();
+        simulationControls.ResetControls();
         ShowPanel(startPanel);
     }
 
     // muestra la pantalla indicada u oculta todas para jugar
     private void ShowPanel(GameObject panel)
     {
+        timeManager.SetRunning(panel == null && SelectedMode != SimulationMode.None);
         startPanel.SetActive(panel == startPanel);
         winPanel.SetActive(panel == winPanel);
         losePanel.SetActive(panel == losePanel);

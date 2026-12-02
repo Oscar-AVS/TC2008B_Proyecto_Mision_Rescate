@@ -12466,6 +12466,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SimulationControlUI
   pauseButtonText: {fileID: 1509109427}
+  timeManager: {fileID: 1390281180}
 --- !u!1 &740666779
 GameObject:
   m_ObjectHideFlags: 0
@@ -46288,6 +46289,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1390281179}
   - component: {fileID: 1390281178}
+  - component: {fileID: 1390281180}
   m_Layer: 0
   m_Name: MenuManager
   m_TagString: Untagged
@@ -46313,6 +46315,7 @@ MonoBehaviour:
   missionPanel: {fileID: 82246329}
   simulationButtons: {fileID: 740093594}
   simulationControls: {fileID: 740093599}
+  timeManager: {fileID: 1390281180}
 --- !u!4 &1390281179
 Transform:
   m_ObjectHideFlags: 0
@@ -46328,6 +46331,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1390281180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1390281177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da256ec49e67045b1aa8b41aa85f75e9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::TimeManager
+  timerText: {fileID: 1025168450}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -7,6 +7,9 @@ public class SimulationControlUI : MonoBehaviour
     // etiqueta que alterna entre pausar y reanudar
     [SerializeField] private TextMeshProUGUI pauseButtonText;
 
+    // cronómetro que se reinicia junto con los controles
+    [SerializeField] private TimeManager timeManager;
+
     // indica si la misión está en pausa
     private bool isPaused = false;
     // indica si hace falta reiniciar para continuar
@@ -43,8 +46,15 @@ public class SimulationControlUI : MonoBehaviour
         }
     }
 
-    // limpia la pausa y la detención para volver a jugar
+    // reinicia los controles y el cronómetro
     public void RestartSimulation()
+    {
+        ResetControls();
+        timeManager.ResetTimer();
+    }
+
+    // restablece el avance del tiempo y el botón de pausa
+    public void ResetControls()
     {
         isPaused = false;
         isStopped = false;
