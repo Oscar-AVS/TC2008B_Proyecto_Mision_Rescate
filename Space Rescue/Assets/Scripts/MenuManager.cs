@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public class MenuManager : MonoBehaviour
@@ -20,6 +21,16 @@ public class MenuManager : MonoBehaviour
     // referencia para restablecer la pausa y la detención
     public SimulationControlUI simulationControls;
     public TimeManager timeManager;
+
+    // textos de los resultados de victoria y derrota
+    public TextMeshProUGUI winRescuedText;
+    public TextMeshProUGUI winLostText;
+    public TextMeshProUGUI winDamageText;
+    public TextMeshProUGUI winTimeText;
+    public TextMeshProUGUI loseRescuedText;
+    public TextMeshProUGUI loseLostText;
+    public TextMeshProUGUI loseDamageText;
+    public TextMeshProUGUI loseTimeText;
 
     // guarda la modalidad elegida durante la misión
     public SimulationMode SelectedMode { get; private set; }
@@ -55,6 +66,7 @@ public class MenuManager : MonoBehaviour
     public void ShowWinPanel()
     {
         simulationControls.StopSimulation();
+        CopyResults(winRescuedText, winLostText, winDamageText, winTimeText);
         ShowPanel(winPanel);
     }
 
@@ -62,7 +74,19 @@ public class MenuManager : MonoBehaviour
     public void ShowLosePanel()
     {
         simulationControls.StopSimulation();
+        CopyResults(loseRescuedText, loseLostText, loseDamageText, loseTimeText);
         ShowPanel(losePanel);
+    }
+
+    // copia los valores que ya muestra el tablero
+    private void CopyResults(TextMeshProUGUI rescued, TextMeshProUGUI lost,
+        TextMeshProUGUI damage, TextMeshProUGUI elapsed)
+    {
+        ControlBoard board = simulationControls.controlBoard;
+        rescued.text = board.rescuedText.text;
+        lost.text = board.lostText.text;
+        damage.text = board.damageText.text;
+        elapsed.text = timeManager.timerText.text;
     }
 
     // vuelve al menú y limpia la misión anterior

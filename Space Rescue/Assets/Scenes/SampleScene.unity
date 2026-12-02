@@ -46549,6 +46549,14 @@ MonoBehaviour:
   simulationButtons: {fileID: 740093594}
   simulationControls: {fileID: 740093599}
   timeManager: {fileID: 1390281180}
+  winRescuedText: {fileID: 1955236413}
+  winLostText: {fileID: 530191857}
+  winDamageText: {fileID: 1963298677}
+  winTimeText: {fileID: 984812318}
+  loseRescuedText: {fileID: 412295123}
+  loseLostText: {fileID: 1287650424}
+  loseDamageText: {fileID: 744969513}
+  loseTimeText: {fileID: 1574095573}
 --- !u!4 &1390281179
 Transform:
   m_ObjectHideFlags: 0
