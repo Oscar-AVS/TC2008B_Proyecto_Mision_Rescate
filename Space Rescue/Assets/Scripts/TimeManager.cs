@@ -4,7 +4,7 @@ using UnityEngine;
 public class TimeManager : MonoBehaviour
 {
     // texto del cronómetro en el tablero de control
-    [SerializeField] private TextMeshProUGUI timerText;
+    public TextMeshProUGUI timerText;
 
     private float elapsedTime;
     private int displayedSeconds;

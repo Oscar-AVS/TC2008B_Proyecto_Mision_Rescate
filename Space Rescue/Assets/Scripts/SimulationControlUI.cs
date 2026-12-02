@@ -5,16 +5,16 @@ public class SimulationControlUI : MonoBehaviour
 {
     [Header("Referencias UI")]
     // etiqueta que alterna entre pausar y reanudar
-    [SerializeField] private TextMeshProUGUI pauseButtonText;
+    public TextMeshProUGUI pauseButtonText;
 
     // cronómetro que se reinicia junto con los controles
-    [SerializeField] private TimeManager timeManager;
+    public TimeManager timeManager;
 
     // tablero que se limpia al reiniciar la misión
-    [SerializeField] private ControlBoard controlBoard;
+    public ControlBoard controlBoard;
 
     // astronautas que vuelven a su posición inicial al reiniciar
-    [SerializeField] private AstronautController[] astronauts;
+    public AstronautController[] astronauts;
 
     // indica si la misión está en pausa
     private bool isPaused = false;

@@ -5,12 +5,12 @@ using UnityEngine.UI;
 public class ControlBoard : MonoBehaviour
 {
     // textos de los contadores del tablero
-    [SerializeField] private TextMeshProUGUI rescuedText;
-    [SerializeField] private TextMeshProUGUI lostText;
-    [SerializeField] private TextMeshProUGUI damageText;
+    public TextMeshProUGUI rescuedText;
+    public TextMeshProUGUI lostText;
+    public TextMeshProUGUI damageText;
 
     // indicadores en orden, del astronauta uno al seis
-    [SerializeField] private Image[] astronautIndicators;
+    public Image[] astronautIndicators;
     private Color[] indicatorColors;
 
     // guarda los colores originales y limpia el tablero al iniciar
