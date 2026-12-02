@@ -9,6 +9,9 @@ public class ControlBoard : MonoBehaviour
     public TextMeshProUGUI lostText;
     public TextMeshProUGUI damageText;
 
+    // zonas que muestran los extraterrestres de cada contador
+    public VictimZonesController victimZones;
+
     // indicadores en orden, del astronauta uno al seis
     public Image[] astronautIndicators;
     private Color[] indicatorColors;
@@ -27,12 +30,14 @@ public class ControlBoard : MonoBehaviour
     public void UpdateRescued(int count)
     {
         rescuedText.text = $"{count}/7";
+        victimZones.UpdateRescued(count);
     }
 
     // muestra cuántos extraterrestres se han perdido
     public void UpdateLost(int count)
     {
         lostText.text = $"{count}/4";
+        victimZones.UpdateLost(count);
     }
 
     // muestra el daño acumulado de la estación

@@ -46523,6 +46523,7 @@ GameObject:
   - component: {fileID: 1390281181}
   - component: {fileID: 1390281182}
   - component: {fileID: 1390281183}
+  - component: {fileID: 1390281184}
   m_Layer: 0
   m_Name: MenuManager
   m_TagString: Untagged
@@ -46607,6 +46608,7 @@ MonoBehaviour:
   - {fileID: 1727922906}
   - {fileID: 1607164722}
   - {fileID: 172090223}
+  victimZones: {fileID: 1390281184}
 --- !u!23 &10376624 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 1473328910379012417, guid: c5eee593cb82c4fc7bcf57267c13c904, type: 3}
@@ -48395,6 +48397,33 @@ MonoBehaviour:
   radiationExplosionPrefab: {fileID: 264011585147667060, guid: 122234c9aecc3437ea4dabe4b357aaae, type: 3}
   radiationRemovalPrefab: {fileID: 1227913798700830748, guid: b050384dd1bba4d4382df2fa8ed84a11, type: 3}
   meteoriteRemovalPrefab: {fileID: 5765844202464203161, guid: 646e2259e5fa1494da85b1982b656f18, type: 3}
+--- !u!114 &1390281184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1390281177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c974f0e3e6a65455e8b19210b53e20ed, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::VictimZonesController
+  alienPrefab: {fileID: 5706822833605873478, guid: 8d7927b2ad8b94bf397506f06ecd0dec, type: 3}
+  rescuedSpots:
+  - {fileID: 148533593}
+  - {fileID: 1530872992}
+  - {fileID: 1962745803}
+  - {fileID: 635865373}
+  - {fileID: 452931157}
+  - {fileID: 1561098771}
+  - {fileID: 1463036071}
+  lostSpots:
+  - {fileID: 1773331899}
+  - {fileID: 350767088}
+  - {fileID: 1366298661}
+  - {fileID: 907877514}
+  victimScale: 0.7
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
