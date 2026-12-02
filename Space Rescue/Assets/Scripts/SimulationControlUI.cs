@@ -13,6 +13,9 @@ public class SimulationControlUI : MonoBehaviour
     // tablero que se limpia al reiniciar la misión
     [SerializeField] private ControlBoard controlBoard;
 
+    // astronautas que vuelven a su posición inicial al reiniciar
+    [SerializeField] private AstronautController[] astronauts;
+
     // indica si la misión está en pausa
     private bool isPaused = false;
     // indica si hace falta reiniciar para continuar
@@ -49,12 +52,14 @@ public class SimulationControlUI : MonoBehaviour
         }
     }
 
-    // reinicia los controles, el cronómetro y los indicadores del tablero
+    // reinicia los controles, el tablero y los astronautas
     public void RestartSimulation()
     {
         ResetControls();
         timeManager.ResetTimer();
         controlBoard.ResetBoard();
+        foreach (AstronautController astronaut in astronauts)
+            astronaut.ResetAstronaut();
     }
 
     // restablece el avance del tiempo y el botón de pausa

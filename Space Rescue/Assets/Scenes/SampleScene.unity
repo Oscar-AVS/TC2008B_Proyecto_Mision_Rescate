@@ -282,7 +282,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8163862136018660720, guid: c5eee593cb82c4fc7bcf57267c13c904, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 10376626}
   m_SourcePrefab: {fileID: 100100000, guid: c5eee593cb82c4fc7bcf57267c13c904, type: 3}
 --- !u!4 &10376623 stripped
 Transform:
@@ -6516,7 +6519,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8570054996493587755, guid: 0d6d1d93bf56b4cd687fded74ff1c5c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 409304927}
   m_SourcePrefab: {fileID: 100100000, guid: 0d6d1d93bf56b4cd687fded74ff1c5c5, type: 3}
 --- !u!4 &409304924 stripped
 Transform:
@@ -12468,6 +12474,13 @@ MonoBehaviour:
   pauseButtonText: {fileID: 1509109427}
   timeManager: {fileID: 1390281180}
   controlBoard: {fileID: 1390281181}
+  astronauts:
+  - {fileID: 409304927}
+  - {fileID: 948902614}
+  - {fileID: 1526135803}
+  - {fileID: 10376626}
+  - {fileID: 2039162932}
+  - {fileID: 1595384206}
 --- !u!1 &740666779
 GameObject:
   m_ObjectHideFlags: 0
@@ -17431,7 +17444,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8560799776122433801, guid: 9f8c8dc7784bc41f29caf30b2178b01f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 948902614}
   m_SourcePrefab: {fileID: 100100000, guid: 9f8c8dc7784bc41f29caf30b2178b01f, type: 3}
 --- !u!4 &948902611 stripped
 Transform:
@@ -26549,7 +26565,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5716715959364884420, guid: 48675d3fa351c4fac984021b5f012e79, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1526135803}
   m_SourcePrefab: {fileID: 100100000, guid: 48675d3fa351c4fac984021b5f012e79, type: 3}
 --- !u!4 &1526135800 stripped
 Transform:
@@ -27539,7 +27558,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8819486331075103183, guid: 3bb2a8238c89a4b089004965b6e84b94, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1595384206}
   m_SourcePrefab: {fileID: 100100000, guid: 3bb2a8238c89a4b089004965b6e84b94, type: 3}
 --- !u!4 &1595384203 stripped
 Transform:
@@ -35715,7 +35737,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3869644428784970992, guid: 071272ce93c4e46a59c354dfd6a1bb5f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2039162932}
   m_SourcePrefab: {fileID: 100100000, guid: 071272ce93c4e46a59c354dfd6a1bb5f, type: 3}
 --- !u!4 &2039162929 stripped
 Transform:
@@ -46368,6 +46393,174 @@ MonoBehaviour:
   - {fileID: 1727922906}
   - {fileID: 1607164722}
   - {fileID: 172090223}
+--- !u!23 &10376624 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1473328910379012417, guid: c5eee593cb82c4fc7bcf57267c13c904, type: 3}
+  m_PrefabInstance: {fileID: 10376622}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &10376625 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8163862136018660720, guid: c5eee593cb82c4fc7bcf57267c13c904, type: 3}
+  m_PrefabInstance: {fileID: 10376622}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &10376626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 10376625}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e20060fdad2d346b5a69de81216011ac, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::AstronautController
+  astronautId: 4
+  moveSpeed: 5
+  carryIndicator: {fileID: 10376624}
+  ledOff: {fileID: 2100000, guid: 8955878c118534cf5b2f252938106ccd, type: 2}
+  ledOn: {fileID: 2100000, guid: 91fa84e103f7245da8fcd5f1fee48148, type: 2}
+  controlBoard: {fileID: 1390281181}
+--- !u!23 &409304925 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1429750021067958554, guid: 0d6d1d93bf56b4cd687fded74ff1c5c5, type: 3}
+  m_PrefabInstance: {fileID: 409304923}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &409304926 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8570054996493587755, guid: 0d6d1d93bf56b4cd687fded74ff1c5c5, type: 3}
+  m_PrefabInstance: {fileID: 409304923}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &409304927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 409304926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e20060fdad2d346b5a69de81216011ac, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::AstronautController
+  astronautId: 1
+  moveSpeed: 5
+  carryIndicator: {fileID: 409304925}
+  ledOff: {fileID: 2100000, guid: 8955878c118534cf5b2f252938106ccd, type: 2}
+  ledOn: {fileID: 2100000, guid: 91fa84e103f7245da8fcd5f1fee48148, type: 2}
+  controlBoard: {fileID: 1390281181}
+--- !u!23 &948902612 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1438794009242127672, guid: 9f8c8dc7784bc41f29caf30b2178b01f, type: 3}
+  m_PrefabInstance: {fileID: 948902610}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &948902613 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8560799776122433801, guid: 9f8c8dc7784bc41f29caf30b2178b01f, type: 3}
+  m_PrefabInstance: {fileID: 948902610}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &948902614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 948902613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e20060fdad2d346b5a69de81216011ac, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::AstronautController
+  astronautId: 2
+  moveSpeed: 5
+  carryIndicator: {fileID: 948902612}
+  ledOff: {fileID: 2100000, guid: 8955878c118534cf5b2f252938106ccd, type: 2}
+  ledOn: {fileID: 2100000, guid: 91fa84e103f7245da8fcd5f1fee48148, type: 2}
+  controlBoard: {fileID: 1390281181}
+--- !u!23 &1526135801 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 3056914373664779253, guid: 48675d3fa351c4fac984021b5f012e79, type: 3}
+  m_PrefabInstance: {fileID: 1526135799}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1526135802 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5716715959364884420, guid: 48675d3fa351c4fac984021b5f012e79, type: 3}
+  m_PrefabInstance: {fileID: 1526135799}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1526135803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1526135802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e20060fdad2d346b5a69de81216011ac, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::AstronautController
+  astronautId: 3
+  moveSpeed: 5
+  carryIndicator: {fileID: 1526135801}
+  ledOff: {fileID: 2100000, guid: 8955878c118534cf5b2f252938106ccd, type: 2}
+  ledOn: {fileID: 2100000, guid: 91fa84e103f7245da8fcd5f1fee48148, type: 2}
+  controlBoard: {fileID: 1390281181}
+--- !u!23 &1595384204 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2259841205690316286, guid: 3bb2a8238c89a4b089004965b6e84b94, type: 3}
+  m_PrefabInstance: {fileID: 1595384202}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1595384205 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8819486331075103183, guid: 3bb2a8238c89a4b089004965b6e84b94, type: 3}
+  m_PrefabInstance: {fileID: 1595384202}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1595384206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1595384205}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e20060fdad2d346b5a69de81216011ac, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::AstronautController
+  astronautId: 6
+  moveSpeed: 5
+  carryIndicator: {fileID: 1595384204}
+  ledOff: {fileID: 2100000, guid: 8955878c118534cf5b2f252938106ccd, type: 2}
+  ledOn: {fileID: 2100000, guid: 91fa84e103f7245da8fcd5f1fee48148, type: 2}
+  controlBoard: {fileID: 1390281181}
+--- !u!23 &2039162930 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5803504491699310785, guid: 071272ce93c4e46a59c354dfd6a1bb5f, type: 3}
+  m_PrefabInstance: {fileID: 2039162928}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2039162931 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3869644428784970992, guid: 071272ce93c4e46a59c354dfd6a1bb5f, type: 3}
+  m_PrefabInstance: {fileID: 2039162928}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2039162932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2039162931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e20060fdad2d346b5a69de81216011ac, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::AstronautController
+  astronautId: 5
+  moveSpeed: 5
+  carryIndicator: {fileID: 2039162930}
+  ledOff: {fileID: 2100000, guid: 8955878c118534cf5b2f252938106ccd, type: 2}
+  ledOn: {fileID: 2100000, guid: 91fa84e103f7245da8fcd5f1fee48148, type: 2}
+  controlBoard: {fileID: 1390281181}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
