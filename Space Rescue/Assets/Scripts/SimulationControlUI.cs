@@ -25,6 +25,9 @@ public class SimulationControlUI : MonoBehaviour
     // puntos de interés que se retiran al reiniciar
     public PDIController pdiController;
 
+    // peligros y efectos que se eliminan al reiniciar
+    public HazardController hazardController;
+
     // indica si la misión está en pausa
     private bool isPaused = false;
     // indica si hace falta reiniciar para continuar
@@ -74,6 +77,7 @@ public class SimulationControlUI : MonoBehaviour
         foreach (WallController wall in walls)
             wall.ResetWall();
         pdiController.ClearPDIs();
+        hazardController.ClearHazards();
     }
 
     // restablece el avance del tiempo y el botón de pausa

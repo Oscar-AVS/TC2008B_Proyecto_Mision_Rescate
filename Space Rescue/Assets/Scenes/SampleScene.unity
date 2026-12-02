@@ -12606,6 +12606,7 @@ MonoBehaviour:
   - {fileID: 1119398865}
   - {fileID: 1782420498}
   pdiController: {fileID: 1390281182}
+  hazardController: {fileID: 1390281183}
 --- !u!1 &740666779
 GameObject:
   m_ObjectHideFlags: 0
@@ -46521,6 +46522,7 @@ GameObject:
   - component: {fileID: 1390281180}
   - component: {fileID: 1390281181}
   - component: {fileID: 1390281182}
+  - component: {fileID: 1390281183}
   m_Layer: 0
   m_Name: MenuManager
   m_TagString: Untagged
@@ -48368,6 +48370,23 @@ MonoBehaviour:
   pdiPrefab: {fileID: 930243775615880905, guid: 706e011c906d74e59a5cd8c0ed9be19d, type: 3}
   alienPrefab: {fileID: 5706822833605873478, guid: 8d7927b2ad8b94bf397506f06ecd0dec, type: 3}
   falseAlarmPrefab: {fileID: 7510630097668813863, guid: d8d06a82f6edc4223a2f138152e253a5, type: 3}
+--- !u!114 &1390281183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1390281177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdb3c8b74f1e0433bbef2ad5faa4cafe, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::HazardController
+  meteoritePrefab: {fileID: 7816392484227148276, guid: 322e7963697dc470cb5bffd9c7cb6d09, type: 3}
+  radiationPrefab: {fileID: 1999070868877230161, guid: 7496216158ff5427a9600fe450751858, type: 3}
+  radiationExplosionPrefab: {fileID: 264011585147667060, guid: 122234c9aecc3437ea4dabe4b357aaae, type: 3}
+  radiationRemovalPrefab: {fileID: 1227913798700830748, guid: b050384dd1bba4d4382df2fa8ed84a11, type: 3}
+  meteoriteRemovalPrefab: {fileID: 5765844202464203161, guid: 646e2259e5fa1494da85b1982b656f18, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
