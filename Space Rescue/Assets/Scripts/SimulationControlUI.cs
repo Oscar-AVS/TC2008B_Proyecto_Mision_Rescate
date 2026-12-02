@@ -22,6 +22,9 @@ public class SimulationControlUI : MonoBehaviour
     // paredes que recuperan su estado al reiniciar
     public WallController[] walls;
 
+    // puntos de interés que se retiran al reiniciar
+    public PDIController pdiController;
+
     // indica si la misión está en pausa
     private bool isPaused = false;
     // indica si hace falta reiniciar para continuar
@@ -70,6 +73,7 @@ public class SimulationControlUI : MonoBehaviour
             door.ResetDoor();
         foreach (WallController wall in walls)
             wall.ResetWall();
+        pdiController.ClearPDIs();
     }
 
     // restablece el avance del tiempo y el botón de pausa
