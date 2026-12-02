@@ -10,6 +10,9 @@ public class SimulationControlUI : MonoBehaviour
     // cronómetro que se reinicia junto con los controles
     [SerializeField] private TimeManager timeManager;
 
+    // tablero que se limpia al reiniciar la misión
+    [SerializeField] private ControlBoard controlBoard;
+
     // indica si la misión está en pausa
     private bool isPaused = false;
     // indica si hace falta reiniciar para continuar
@@ -46,11 +49,12 @@ public class SimulationControlUI : MonoBehaviour
         }
     }
 
-    // reinicia los controles y el cronómetro
+    // reinicia los controles, el cronómetro y los indicadores del tablero
     public void RestartSimulation()
     {
         ResetControls();
         timeManager.ResetTimer();
+        controlBoard.ResetBoard();
     }
 
     // restablece el avance del tiempo y el botón de pausa
