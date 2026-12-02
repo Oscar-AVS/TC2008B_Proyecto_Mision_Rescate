@@ -1,23 +1,28 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using TMPro;
 
 public class SimulationControlUI : MonoBehaviour
 {
     [Header("Referencias UI")]
+    // etiqueta que alterna entre pausar y reanudar
     [SerializeField] private TextMeshProUGUI pauseButtonText;
 
+    // indica si la misión está en pausa
     private bool isPaused = false;
+    // indica si hace falta reiniciar para continuar
     private bool isStopped = false;
 
+    // activa el avance del tiempo y actualiza el botón al iniciar
     private void Start()
     {
         Time.timeScale = 1f;
         UpdatePauseLabel();
     }
 
+    // alterna entre pausar y reanudar
     public void TogglePause()
     {
+        // solo se puede reanudar una misión que no se haya detenido
         if (isStopped) return;
 
         isPaused = !isPaused;
@@ -25,6 +30,7 @@ public class SimulationControlUI : MonoBehaviour
         UpdatePauseLabel();
     }
 
+    // detiene la misión y devuelve al botón su texto inicial
     public void StopSimulation()
     {
         isStopped = true;
@@ -37,12 +43,16 @@ public class SimulationControlUI : MonoBehaviour
         }
     }
 
+    // limpia la pausa y la detención para volver a jugar
     public void RestartSimulation()
     {
+        isPaused = false;
+        isStopped = false;
         Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        UpdatePauseLabel();
     }
 
+    // muestra la acción disponible según el estado de pausa
     private void UpdatePauseLabel()
     {
         if (pauseButtonText != null)
