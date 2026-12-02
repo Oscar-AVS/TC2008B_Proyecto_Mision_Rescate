@@ -935,7 +935,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 70666898}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &70666894 stripped
 Transform:
@@ -1258,7 +1261,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 85202727}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &85202723 stripped
 Transform:
@@ -5051,7 +5057,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 343395288}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &343395284 stripped
 Transform:
@@ -6252,7 +6261,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 396830234}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &396830230 stripped
 Transform:
@@ -6986,7 +6998,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 444268594}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &444268590 stripped
 Transform:
@@ -8427,7 +8442,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 524917914}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &524917910 stripped
 Transform:
@@ -9792,7 +9810,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 597505276}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &597505272 stripped
 Transform:
@@ -10567,7 +10588,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 640508642}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &640508638 stripped
 Transform:
@@ -12481,6 +12505,19 @@ MonoBehaviour:
   - {fileID: 10376626}
   - {fileID: 2039162932}
   - {fileID: 1595384206}
+  doors:
+  - {fileID: 396830234}
+  - {fileID: 597505276}
+  - {fileID: 640508642}
+  - {fileID: 70666898}
+  - {fileID: 1183727646}
+  - {fileID: 1812805405}
+  - {fileID: 1072933196}
+  - {fileID: 444268594}
+  - {fileID: 343395288}
+  - {fileID: 524917914}
+  - {fileID: 85202727}
+  - {fileID: 1990136768}
 --- !u!1 &740666779
 GameObject:
   m_ObjectHideFlags: 0
@@ -19638,7 +19675,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1072933196}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &1072933192 stripped
 Transform:
@@ -21403,7 +21443,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1183727646}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &1183727642 stripped
 Transform:
@@ -31392,7 +31435,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1812805405}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &1812805401 stripped
 Transform:
@@ -34595,7 +34641,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1990136768}
   m_SourcePrefab: {fileID: 100100000, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
 --- !u!4 &1990136764 stripped
 Transform:
@@ -46561,6 +46610,378 @@ MonoBehaviour:
   ledOff: {fileID: 2100000, guid: 8955878c118534cf5b2f252938106ccd, type: 2}
   ledOn: {fileID: 2100000, guid: 91fa84e103f7245da8fcd5f1fee48148, type: 2}
   controlBoard: {fileID: 1390281181}
+--- !u!1 &70666895 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 70666893}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &70666896 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 70666893}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &70666897 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 70666893}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &70666898
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70666897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 4
+  closedFrame: {fileID: 70666896}
+  closedBarrier: {fileID: 70666895}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &85202724 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 85202722}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &85202725 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 85202722}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &85202726 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 85202722}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &85202727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 85202726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 11
+  closedFrame: {fileID: 85202725}
+  closedBarrier: {fileID: 85202724}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &343395285 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 343395283}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &343395286 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 343395283}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &343395287 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 343395283}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &343395288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 343395287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 9
+  closedFrame: {fileID: 343395286}
+  closedBarrier: {fileID: 343395285}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &396830231 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 396830229}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &396830232 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 396830229}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &396830233 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 396830229}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &396830234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 396830233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 1
+  closedFrame: {fileID: 396830232}
+  closedBarrier: {fileID: 396830231}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &444268591 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 444268589}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &444268592 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 444268589}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &444268593 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 444268589}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &444268594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 444268593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 8
+  closedFrame: {fileID: 444268592}
+  closedBarrier: {fileID: 444268591}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &524917911 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 524917909}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &524917912 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 524917909}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &524917913 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 524917909}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &524917914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 524917913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 10
+  closedFrame: {fileID: 524917912}
+  closedBarrier: {fileID: 524917911}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &597505273 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 597505271}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &597505274 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 597505271}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &597505275 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 597505271}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &597505276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 597505275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 2
+  closedFrame: {fileID: 597505274}
+  closedBarrier: {fileID: 597505273}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &640508639 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 640508637}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &640508640 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 640508637}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &640508641 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 640508637}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &640508642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640508641}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 3
+  closedFrame: {fileID: 640508640}
+  closedBarrier: {fileID: 640508639}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &1072933193 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1072933191}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1072933194 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1072933191}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1072933195 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1072933191}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1072933196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1072933195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 7
+  closedFrame: {fileID: 1072933194}
+  closedBarrier: {fileID: 1072933193}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &1183727643 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1183727641}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1183727644 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1183727641}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1183727645 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1183727641}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1183727646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1183727645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 5
+  closedFrame: {fileID: 1183727644}
+  closedBarrier: {fileID: 1183727643}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &1812805402 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1812805400}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1812805403 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1812805400}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1812805404 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1812805400}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1812805405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1812805404}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 6
+  closedFrame: {fileID: 1812805403}
+  closedBarrier: {fileID: 1812805402}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
+--- !u!1 &1990136765 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 898825569022529618, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1990136763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1990136766 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5160017469023939935, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1990136763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1990136767 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7571337771653571081, guid: 039aa7b85a1ff4e6fb0b50eb8194269d, type: 3}
+  m_PrefabInstance: {fileID: 1990136763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1990136768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1990136767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec1e6a3c749734b7193e22ad68da9ca9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::DoorController
+  doorId: 12
+  closedFrame: {fileID: 1990136766}
+  closedBarrier: {fileID: 1990136765}
+  openDoorPrefab: {fileID: 7731226565674535052, guid: 842ad6ad11d4b42d583761780260503d, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

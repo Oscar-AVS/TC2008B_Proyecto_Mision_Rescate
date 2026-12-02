@@ -16,6 +16,9 @@ public class SimulationControlUI : MonoBehaviour
     // astronautas que vuelven a su posición inicial al reiniciar
     public AstronautController[] astronauts;
 
+    // compuertas que recuperan su estado al reiniciar
+    public DoorController[] doors;
+
     // indica si la misión está en pausa
     private bool isPaused = false;
     // indica si hace falta reiniciar para continuar
@@ -52,7 +55,7 @@ public class SimulationControlUI : MonoBehaviour
         }
     }
 
-    // reinicia los controles, el tablero y los astronautas
+    // reinicia los controles, el tablero, los astronautas y las compuertas
     public void RestartSimulation()
     {
         ResetControls();
@@ -60,6 +63,8 @@ public class SimulationControlUI : MonoBehaviour
         controlBoard.ResetBoard();
         foreach (AstronautController astronaut in astronauts)
             astronaut.ResetAstronaut();
+        foreach (DoorController door in doors)
+            door.ResetDoor();
     }
 
     // restablece el avance del tiempo y el botón de pausa
