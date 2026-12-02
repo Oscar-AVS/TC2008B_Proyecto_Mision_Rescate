@@ -51,24 +51,26 @@ public class MenuManager : MonoBehaviour
         ShowPanel(null);
     }
 
-    // muestra la pantalla de victoria
+    // congela la misión y muestra la victoria
     public void ShowWinPanel()
     {
+        simulationControls.StopSimulation();
         ShowPanel(winPanel);
     }
 
-    // muestra la pantalla de derrota
+    // congela la misión y muestra la derrota
     public void ShowLosePanel()
     {
+        simulationControls.StopSimulation();
         ShowPanel(losePanel);
     }
 
-    // vuelve al menú y borra la modalidad elegida
+    // vuelve al menú y limpia la misión anterior
     public void ReturnToMainMenu()
     {
         SelectedMode = SimulationMode.None;
-        simulationControls.ResetControls();
         ShowPanel(startPanel);
+        simulationControls.RestartSimulation();
     }
 
     // muestra la pantalla indicada u oculta todas para jugar

@@ -33,13 +33,6 @@ public class SimulationControlUI : MonoBehaviour
     // indica si hace falta reiniciar para continuar
     private bool isStopped = false;
 
-    // activa el avance del tiempo y actualiza el botón al iniciar
-    private void Start()
-    {
-        Time.timeScale = 1f;
-        UpdatePauseLabel();
-    }
-
     // alterna entre pausar y reanudar
     public void TogglePause()
     {
@@ -58,10 +51,7 @@ public class SimulationControlUI : MonoBehaviour
         isPaused = false;
         Time.timeScale = 0f;
 
-        if (pauseButtonText != null)
-        {
-            pauseButtonText.text = "Pause";
-        }
+        UpdatePauseLabel();
     }
 
     // restablece los controles y los elementos de la misión
