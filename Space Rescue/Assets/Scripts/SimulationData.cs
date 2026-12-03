@@ -35,8 +35,10 @@ public class EdgeData
     public int rowB;
     public int columnB;
 
-    // wall: 0 normal, 1 dañada, 2 destruida; door: 0 cerrada, 1 abierta
     public string type;
+
+    // códigos de python: 0 libre, 1 pared intacta, 2 compuerta cerrada
+    // 3 compuerta abierta, 4 pared dañada
     public int state;
 }
 

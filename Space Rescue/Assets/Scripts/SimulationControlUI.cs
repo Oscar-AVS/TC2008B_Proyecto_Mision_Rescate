@@ -66,6 +66,30 @@ public class SimulationControlUI : MonoBehaviour
         return null;
     }
 
+    // traduce el estado de python al elemento que ocupa el borde
+    public void ApplyEdgeState(int rowA, int columnA, int rowB, int columnB, int state)
+    {
+        switch (state)
+        {
+            case 0:
+                // si el borde está libre, no hay una pared que sustituir
+                GetWall(rowA, columnA, rowB, columnB)?.SetState(2);
+                break;
+            case 1:
+                GetWall(rowA, columnA, rowB, columnB)?.SetState(0);
+                break;
+            case 2:
+                GetDoor(rowA, columnA, rowB, columnB)?.Close();
+                break;
+            case 3:
+                GetDoor(rowA, columnA, rowB, columnB)?.Open();
+                break;
+            case 4:
+                GetWall(rowA, columnA, rowB, columnB)?.SetState(1);
+                break;
+        }
+    }
+
     // admite pequeños ajustes visuales en las uniones
     private bool MatchesEdge(Vector3 position, Vector3 center)
     {
