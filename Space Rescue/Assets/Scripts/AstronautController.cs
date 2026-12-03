@@ -57,6 +57,19 @@ public class AstronautController : MonoBehaviour
         return true;
     }
 
+    // indica si el astronauta todavía está en camino
+    public bool IsMoving()
+    {
+        return transform.position != destination;
+    }
+
+    // coloca al astronauta directamente en la casilla indicada
+    public void PlaceAtCell(int row, int column)
+    {
+        if (SetDestination(row, column))
+            transform.position = destination;
+    }
+
     // refleja la carga en el casco y en el tablero de control
     public void SetCarryingAlien(bool isCarrying)
     {

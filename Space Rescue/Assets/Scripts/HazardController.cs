@@ -54,6 +54,18 @@ public class HazardController : MonoBehaviour
         RemoveHazard(cell, meteoritePrefab, meteoriteRemovalPrefab);
     }
 
+    // indica si queda algún efecto temporal en reproducción
+    public bool HasActiveEffects => effects.Count > 0;
+
+    // retira un peligro al sincronizar el tablero
+    public void RemoveHazardAt(Vector2Int cell)
+    {
+        if (!hazards.TryGetValue(cell, out var hazard)) return;
+
+        RemoveInstance(hazard.instance);
+        hazards.Remove(cell);
+    }
+
     // limpia todos los peligros y efectos al reiniciar
     public void ClearHazards()
     {
@@ -73,8 +85,7 @@ public class HazardController : MonoBehaviour
         if (!hazards.TryGetValue(cell, out var hazard) || hazard.prefab != prefab) return;
 
         Vector3 position = hazard.instance.transform.position;
-        RemoveInstance(hazard.instance);
-        hazards.Remove(cell);
+        RemoveHazardAt(cell);
         PlayEffect(cell, position, removalEffect);
     }
 

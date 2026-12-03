@@ -21,6 +21,7 @@ public class MenuManager : MonoBehaviour
     // referencia para restablecer la pausa y la detención
     public SimulationControlUI simulationControls;
     public TimeManager timeManager;
+    public SimulationClient simulationClient;
 
     // textos de los resultados de victoria y derrota
     public TextMeshProUGUI winRescuedText;
@@ -45,18 +46,26 @@ public class MenuManager : MonoBehaviour
     public void SelectRandomSimulation()
     {
         SelectedMode = SimulationMode.Random;
-        RestartMission();
+        simulationClient.StartMission("random");
     }
 
     // inicia la misión en modo de búsqueda de rutas
     public void SelectDijkstraAndAStarSimulation()
     {
         SelectedMode = SimulationMode.DijkstraAndAStar;
-        RestartMission();
+        simulationClient.StartMission("intelligent");
     }
 
-    // restablece los controles y vuelve al tablero con la misma modalidad
+    // vuelve al turno inicial de la modalidad actual
     public void RestartMission()
+    {
+        if (SelectedMode == SimulationMode.None) return;
+
+        simulationClient.RestartMission(SelectedMode == SimulationMode.Random ? "random" : "intelligent");
+    }
+
+    // muestra el tablero al recibir el estado inicial de flask
+    public void ShowMission()
     {
         simulationControls.RestartSimulation();
         ShowPanel(null);
@@ -92,6 +101,7 @@ public class MenuManager : MonoBehaviour
     // vuelve al menú y limpia la misión anterior
     public void ReturnToMainMenu()
     {
+        simulationClient.ReturnToMenu();
         SelectedMode = SimulationMode.None;
         ShowPanel(startPanel);
         simulationControls.RestartSimulation();

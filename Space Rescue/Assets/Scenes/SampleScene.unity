@@ -10375,16 +10375,16 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 740093599}
-        m_TargetAssemblyTypeName: SimulationControlUI, Assembly-CSharp
-        m_MethodName: RestartSimulation
-        m_Mode: 1
+      - m_Target: {fileID: 1390281178}
+        m_TargetAssemblyTypeName: MenuManager, Assembly-CSharp
+        m_MethodName: RestartMission
+        m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName:
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument:
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &627053887
@@ -46524,6 +46524,7 @@ GameObject:
   - component: {fileID: 1390281182}
   - component: {fileID: 1390281183}
   - component: {fileID: 1390281184}
+  - component: {fileID: 1390281185}
   m_Layer: 0
   m_Name: MenuManager
   m_TagString: Untagged
@@ -46558,6 +46559,7 @@ MonoBehaviour:
   loseLostText: {fileID: 1287650424}
   loseDamageText: {fileID: 744969513}
   loseTimeText: {fileID: 1574095573}
+  simulationClient: {fileID: 1390281185}
 --- !u!4 &1390281179
 Transform:
   m_ObjectHideFlags: 0
@@ -48424,6 +48426,20 @@ MonoBehaviour:
   - {fileID: 1366298661}
   - {fileID: 907877514}
   victimScale: 0.7
+--- !u!114 &1390281185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1390281177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e06a49a436402480db7e9fed1d68b1df, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::SimulationClient
+  baseUrl: http://127.0.0.1:5001
+  menu: {fileID: 1390281178}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
