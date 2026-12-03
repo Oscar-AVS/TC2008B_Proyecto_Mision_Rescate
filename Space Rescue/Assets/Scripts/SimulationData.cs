@@ -11,8 +11,9 @@ public class SimulationData
     public PointOfInterestData[] pointsOfInterest;
     public HazardData[] hazards;
     public CounterData counters;
+    public SimulationEventData[] events;
 
-    // resultado provisional: none, win o lose
+    // resultado de flask: none, win o lose
     public string result;
 }
 
@@ -49,7 +50,7 @@ public class PointOfInterestData
     public int row;
     public int column;
 
-    // estado provisional: hidden, victim o falseAlarm
+    // el estado completo solo incluye puntos ocultos
     public string state;
 }
 
@@ -59,7 +60,7 @@ public class HazardData
     public int row;
     public int column;
 
-    // tipo provisional: meteorite o radiation
+    // tipo de peligro: meteorite o radiation
     public string type;
 }
 
@@ -69,4 +70,29 @@ public class CounterData
     public int rescued;
     public int lost;
     public int structuralDamage;
+}
+
+[Serializable]
+public class SimulationEventData
+{
+    // el modelo usa col para las coordenadas de eventos
+    public string tipo;
+    public int id;
+    public int row;
+    public int col;
+    public int count;
+    public int dado1;
+    public int dado2;
+    public ExplosionStepData[] pasos;
+}
+
+[Serializable]
+public class ExplosionStepData
+{
+    public bool esPared;
+    public int[] c1;
+    public int[] c2;
+    public int row;
+    public int col;
+    public int estadoNuevo;
 }
