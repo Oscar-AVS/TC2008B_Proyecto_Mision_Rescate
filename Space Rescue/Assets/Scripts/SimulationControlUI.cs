@@ -33,6 +33,15 @@ public class SimulationControlUI : MonoBehaviour
     // indica si hace falta reiniciar para continuar
     private bool isStopped = false;
 
+    // busca un astronauta por el número de su indicador
+    public AstronautController GetAstronaut(int id)
+    {
+        foreach (AstronautController astronaut in astronauts)
+            if (astronaut.AstronautId == id) return astronaut;
+
+        return null;
+    }
+
     // alterna entre pausar y reanudar
     public void TogglePause()
     {

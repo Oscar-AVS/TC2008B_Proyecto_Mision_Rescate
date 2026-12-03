@@ -46,6 +46,17 @@ public class AstronautController : MonoBehaviour
         destination = position;
     }
 
+    // recibe una casilla y conserva la altura inicial del astronauta
+    public bool SetDestination(int row, int column)
+    {
+        if (!BoardCoordinates.IsValid(row, column)) return false;
+
+        Vector3 position = BoardCoordinates.GetWorldPosition(row, column);
+        position.y = initialPosition.y;
+        SetDestination(position);
+        return true;
+    }
+
     // refleja la carga en el casco y en el tablero de control
     public void SetCarryingAlien(bool isCarrying)
     {
