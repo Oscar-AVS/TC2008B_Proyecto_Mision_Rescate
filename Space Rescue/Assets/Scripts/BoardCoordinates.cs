@@ -26,4 +26,27 @@ public static class BoardCoordinates
 
         return Origin + new Vector3(column * CellSize, 0f, -row * CellSize);
     }
+
+    // calcula el centro del borde entre dos casillas vecinas
+    public static bool TryGetEdgeCenter(int rowA, int columnA, int rowB, int columnB, out Vector3 center)
+    {
+        center = Vector3.zero;
+
+        // usa una casilla interior como punto de partida
+        if (!IsValid(rowA, columnA))
+        {
+            (rowA, rowB) = (rowB, rowA);
+            (columnA, columnB) = (columnB, columnA);
+        }
+
+        if (!IsValid(rowA, columnA)) return false;
+
+        bool neighboringRows = columnA == columnB && (rowB == rowA - 1 || rowB == rowA + 1);
+        bool neighboringColumns = rowA == rowB && (columnB == columnA - 1 || columnB == columnA + 1);
+        if (!neighboringRows && !neighboringColumns) return false;
+
+        center = GetWorldPosition(rowA, columnA) +
+            new Vector3(columnB - columnA, 0f, rowA - rowB) * (CellSize / 2f);
+        return true;
+    }
 }

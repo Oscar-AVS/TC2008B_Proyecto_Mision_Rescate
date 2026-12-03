@@ -42,6 +42,38 @@ public class SimulationControlUI : MonoBehaviour
         return null;
     }
 
+    // busca la pared que ocupa el borde entre las casillas
+    public WallController GetWall(int rowA, int columnA, int rowB, int columnB)
+    {
+        if (!BoardCoordinates.TryGetEdgeCenter(rowA, columnA, rowB, columnB, out Vector3 center))
+            return null;
+
+        foreach (WallController wall in walls)
+            if (MatchesEdge(wall.transform.position, center)) return wall;
+
+        return null;
+    }
+
+    // busca la compuerta que ocupa el borde entre las casillas
+    public DoorController GetDoor(int rowA, int columnA, int rowB, int columnB)
+    {
+        if (!BoardCoordinates.TryGetEdgeCenter(rowA, columnA, rowB, columnB, out Vector3 center))
+            return null;
+
+        foreach (DoorController door in doors)
+            if (MatchesEdge(door.transform.position, center)) return door;
+
+        return null;
+    }
+
+    // admite pequeños ajustes visuales en las uniones
+    private bool MatchesEdge(Vector3 position, Vector3 center)
+    {
+        const float tolerance = 0.25f;
+        return Mathf.Abs(position.x - center.x) <= tolerance &&
+            Mathf.Abs(position.z - center.z) <= tolerance;
+    }
+
     // alterna entre pausar y reanudar
     public void TogglePause()
     {

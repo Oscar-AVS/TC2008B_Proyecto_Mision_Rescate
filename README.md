@@ -81,6 +81,21 @@ Para Python, cada pared bloquea el paso entre las dos casillas del borde. Los bo
 | Wall37 | `V(6, 5)` | (6, 5) ↔ (6, 6) | `(4, -10)` |
 | Wall38 | `V(6, 8)` | (6, 8) ↔ Exterior | `(16, -10)` |
 
+### Coordenadas para consultar bordes en Unity
+
+`GetWall(filaA, columnaA, filaB, columnaB)` y `GetDoor(filaA, columnaA, filaB, columnaB)` usan índices desde cero. Las filas interiores van de 0 a 5 y las columnas de 0 a 7. Las dos casillas deben compartir un lado y se pueden enviar en cualquier orden. Las consultas devuelven el controlador existente o `null` si el borde es inválido o el elemento solicitado no existe.
+
+En el perímetro, una de las coordenadas es la casilla interior y la otra representa la posición inmediatamente fuera del tablero.
+
+| Lado | Coordenada exterior | Ejemplo |
+| --- | --- | --- |
+| Norte | `(-1, columna)` | `(-1, 3) ↔ (0, 3)` identifica `Door9` |
+| Sur | `(6, columna)` | `(5, 4) ↔ (6, 4)` identifica `Door11` |
+| Oeste | `(fila, -1)` | `(2, -1) ↔ (2, 0)` identifica `Door12` |
+| Este | `(fila, 8)` | `(3, 7) ↔ (3, 8)` identifica `Door10` |
+
+Las tablas anteriores numeran las casillas desde 1. Para trasladar un par interior de esas tablas a las consultas de Unity, resta 1 a la fila y a la columna de cada casilla. Por ejemplo, `(0, 2) ↔ (0, 3)` identifica `Door1`.
+
 ## Naves de evacuación
 
 El modelo [Spaceship](https://poly.pizza/m/xNbtFQwirO) fue creado por Quaternius y se distribuye bajo la licencia [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Se importó en formato OBJ para usarlo con el importador de Unity, conservando los dos materiales del modelo original.
